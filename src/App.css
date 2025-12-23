@@ -1,0 +1,46 @@
+ *body {
+    font-family: 'Inter', sans-serif;
+  }
+
+.app-bg-container{
+  min-height: 100vh;
+  width:100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content:flex-start;
+  align-items:center;
+}
+.content-container{
+  width:100%;
+  display: flex;
+  flex-direction: column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  flex-wrap: wrap;
+  margin:0;
+  padding:0;
+  padding-top:250px;
+}
+/*  text section*/
+.text-section{
+  width:70%;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding-bottom:20px;
+}
+.heading{
+  font-size:60px;
+  font-weight:400;
+  color:#252020;
+    margin:0;
+}
+.description{
+    width:70%;
+    font-size:22px;
+  font-weight:400;
+    color:#252020;
+}
